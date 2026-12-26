@@ -1,0 +1,41 @@
+{
+  "model_name": "degradation",
+  "model_version": "2.0.0",
+  "schema_version": 2,
+  "trained_at": "2026-12-26T19:25:04.059097+00:00",
+  "python_version": "3.14.6",
+  "scikit_learn_version": "1.9.1",
+  "dataset": {
+    "synthetic": true,
+    "source": "data/synthetic/trial_dataset (supplied HCSD synthetic trial dataset)",
+    "human_empirical_evidence": false,
+    "train_participants": 144,
+    "test_participants": 36,
+    "train_rows": 1152,
+    "test_rows": 288,
+    "participant_overlap": 0
+  },
+  "feature_schema": "C:\\PROJECTS\\HCSD_Research\\model_outputs\\v2\\degradation\\feature_schema.json",
+  "metrics_file": "C:\\PROJECTS\\HCSD_Research\\model_outputs\\v2\\degradation\\metrics.json",
+  "artifact_status": "valid",
+  "targets": {
+    "speed_change_percent": {
+      "target_column": "window1_speed_change_percent_vs_baseline",
+      "selected_mode": "duration",
+      "selected_model": "ridge"
+    },
+    "error_rate_change": {
+      "target_column": "window1_error_rate_change_vs_baseline",
+      "selected_mode": "duration",
+      "selected_model": "ridge"
+    }
+  },
+  "validation": {
+    "cv": "participant-grouped GroupKFold (5 folds)",
+    "test": "participant-disjoint held-out test file",
+    "loso": "leave-one-subject-out on training participants"
+  },
+  "evaluation_status": "synthetic_pipeline_validation_only",
+  "real_data_evaluation": "pending",
+  "random_state": 42
+}

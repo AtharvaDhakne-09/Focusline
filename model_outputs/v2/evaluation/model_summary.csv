@@ -1,0 +1,11 @@
+model,component,metric,value
+A,causal error classifier (selected),held-out accuracy / macro-F1 / weighted-F1,0.937 / 0.287 / 0.938
+A,causal error classifier (linear_svm),binary error-vs-correct F1 / ROC-AUC / PR-AUC,0.219 / 0.712 / 0.201
+A,alignment/correction detector (rule-based),synthetic error-level precision / recall / F1,0.963 / 0.945 / 0.954
+B,"speed_change_percent (ridge, duration)",held-out MAE / RMSE / R2,4.907 / 5.987 / 0.354
+B,"error_rate_change (ridge, duration)",held-out MAE / RMSE / R2,0.011 / 0.014 / 0.214
+C,"impact classifier (logistic_regression, duration)",held-out accuracy / macro-F1 / weighted-F1,0.531 / 0.363 / 0.544
+D,recovery Weibull AFT (duration),CV C-index / held-out C-index / baseline C-index,0.712 / 0.834 / 0.500
+E,anomaly detector (isolation_forest),ROC-AUC / PR-AUC / F1 / FPR,0.983 / 0.829 / 0.337 / 0.492
+E,anomaly detector (one_class_svm),ROC-AUC / PR-AUC / F1 / FPR,0.611 / 0.168 / 0.200 / 1.000
+E,anomaly detector (statistical_robust_z),ROC-AUC / PR-AUC / F1 / FPR,0.864 / 0.466 / 0.219 / 0.891

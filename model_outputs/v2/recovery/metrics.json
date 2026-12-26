@@ -1,0 +1,55 @@
+{
+  "selected": {
+    "mode": "duration",
+    "model": "weibull_aft",
+    "cv_c_index": 0.711556882723808
+  },
+  "test": {
+    "c_index": 0.8336252189141856,
+    "constant_median_baseline_c_index": 0.5,
+    "train_c_index": 0.7982278013660697,
+    "recovered_n": 18,
+    "censored_n": 270,
+    "regression_on_recovered_only": {
+      "MAE": 3.974913483271417,
+      "RMSE": 4.387528223534538,
+      "R2": -7.32727752682127,
+      "median_absolute_error": 3.6874785981600393,
+      "p90_absolute_error": 6.586185388490282,
+      "n": 18
+    }
+  },
+  "loso": [
+    {
+      "mode": "duration",
+      "model": "weibull_aft",
+      "loso_c_index_mean": 0.715219421101774,
+      "loso_c_index_std": 0.35277177795151893,
+      "folds": 144
+    }
+  ],
+  "cv": [
+    {
+      "mode": "early",
+      "model": "weibull_aft",
+      "cv_c_index": 0.7109701963216033,
+      "cv_c_index_std": 0.18804073653707917,
+      "folds": 5
+    },
+    {
+      "mode": "duration",
+      "model": "weibull_aft",
+      "cv_c_index": 0.711556882723808,
+      "cv_c_index_std": 0.18084511812880896,
+      "folds": 5
+    }
+  ],
+  "recovery_criteria": {
+    "speed_tolerance_percent": 10.0,
+    "accuracy_tolerance": 0.02,
+    "pause_multiplier": 1.5,
+    "pause_absolute_margin_s": 0.25,
+    "consecutive_windows": 2
+  },
+  "note": "MAE/RMSE on recovered trials only are biased by censoring; C-index is the primary metric."
+}

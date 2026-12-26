@@ -1,0 +1,163 @@
+{
+  "model_name": "impact",
+  "modes": {
+    "early": {
+      "numeric": [
+        "sleep_hours",
+        "sleep_quality_1_5",
+        "pre_fatigue_1_5",
+        "pre_stress_1_5",
+        "pre_focus_1_5",
+        "task_familiarity_1_5",
+        "expected_difficulty_1_5",
+        "baseline_typing_wpm",
+        "baseline_error_rate",
+        "baseline_pause_seconds",
+        "interruption_urgency_1_5",
+        "interruption_relevance_1_5",
+        "interruption_cognitive_demand_1_5",
+        "emotional_disturbance_1_5"
+      ],
+      "categorical": [
+        "condition",
+        "task_type",
+        "environment",
+        "deadline_pressure",
+        "interruption_type",
+        "interruption_expectedness"
+      ],
+      "features": [
+        "sleep_hours",
+        "sleep_quality_1_5",
+        "pre_fatigue_1_5",
+        "pre_stress_1_5",
+        "pre_focus_1_5",
+        "task_familiarity_1_5",
+        "expected_difficulty_1_5",
+        "baseline_typing_wpm",
+        "baseline_error_rate",
+        "baseline_pause_seconds",
+        "interruption_urgency_1_5",
+        "interruption_relevance_1_5",
+        "interruption_cognitive_demand_1_5",
+        "emotional_disturbance_1_5",
+        "condition",
+        "task_type",
+        "environment",
+        "deadline_pressure",
+        "interruption_type",
+        "interruption_expectedness"
+      ]
+    },
+    "duration": {
+      "numeric": [
+        "sleep_hours",
+        "sleep_quality_1_5",
+        "pre_fatigue_1_5",
+        "pre_stress_1_5",
+        "pre_focus_1_5",
+        "task_familiarity_1_5",
+        "expected_difficulty_1_5",
+        "baseline_typing_wpm",
+        "baseline_error_rate",
+        "baseline_pause_seconds",
+        "interruption_urgency_1_5",
+        "interruption_relevance_1_5",
+        "interruption_cognitive_demand_1_5",
+        "emotional_disturbance_1_5",
+        "interruption_duration_seconds"
+      ],
+      "categorical": [
+        "condition",
+        "task_type",
+        "environment",
+        "deadline_pressure",
+        "interruption_type",
+        "interruption_expectedness"
+      ],
+      "features": [
+        "sleep_hours",
+        "sleep_quality_1_5",
+        "pre_fatigue_1_5",
+        "pre_stress_1_5",
+        "pre_focus_1_5",
+        "task_familiarity_1_5",
+        "expected_difficulty_1_5",
+        "baseline_typing_wpm",
+        "baseline_error_rate",
+        "baseline_pause_seconds",
+        "interruption_urgency_1_5",
+        "interruption_relevance_1_5",
+        "interruption_cognitive_demand_1_5",
+        "emotional_disturbance_1_5",
+        "condition",
+        "task_type",
+        "environment",
+        "deadline_pressure",
+        "interruption_type",
+        "interruption_expectedness",
+        "interruption_duration_seconds"
+      ]
+    }
+  },
+  "selected_mode": "duration",
+  "features": [
+    "sleep_hours",
+    "sleep_quality_1_5",
+    "pre_fatigue_1_5",
+    "pre_stress_1_5",
+    "pre_focus_1_5",
+    "task_familiarity_1_5",
+    "expected_difficulty_1_5",
+    "baseline_typing_wpm",
+    "baseline_error_rate",
+    "baseline_pause_seconds",
+    "interruption_urgency_1_5",
+    "interruption_relevance_1_5",
+    "interruption_cognitive_demand_1_5",
+    "emotional_disturbance_1_5",
+    "condition",
+    "task_type",
+    "environment",
+    "deadline_pressure",
+    "interruption_type",
+    "interruption_expectedness",
+    "interruption_duration_seconds"
+  ],
+  "numeric_features": [
+    "sleep_hours",
+    "sleep_quality_1_5",
+    "pre_fatigue_1_5",
+    "pre_stress_1_5",
+    "pre_focus_1_5",
+    "task_familiarity_1_5",
+    "expected_difficulty_1_5",
+    "baseline_typing_wpm",
+    "baseline_error_rate",
+    "baseline_pause_seconds",
+    "interruption_urgency_1_5",
+    "interruption_relevance_1_5",
+    "interruption_cognitive_demand_1_5",
+    "emotional_disturbance_1_5",
+    "interruption_duration_seconds"
+  ],
+  "categorical_features": [
+    "condition",
+    "task_type",
+    "environment",
+    "deadline_pressure",
+    "interruption_type",
+    "interruption_expectedness"
+  ],
+  "classes": [
+    "no_significant_degradation",
+    "low_degradation",
+    "moderate_degradation",
+    "high_degradation"
+  ],
+  "thresholds": [
+    0.05358445440956652,
+    0.1142,
+    0.18991720930232586
+  ]
+}

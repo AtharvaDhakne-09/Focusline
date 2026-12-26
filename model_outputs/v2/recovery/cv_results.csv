@@ -1,0 +1,3 @@
+mode,model,cv_c_index,cv_c_index_std,folds
+early,weibull_aft,0.7109701963216033,0.18804073653707917,5
+duration,weibull_aft,0.711556882723808,0.18084511812880896,5

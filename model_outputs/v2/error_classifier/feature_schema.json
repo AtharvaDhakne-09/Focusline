@@ -1,0 +1,33 @@
+{
+  "model_name": "error_classifier",
+  "features": [
+    "iki_prev_ms",
+    "iki_log",
+    "hold_ms",
+    "prev_hold_ms",
+    "rolling_iki_mean_5_ms",
+    "rolling_iki_std_5_ms",
+    "iki_ratio_to_rolling_ms",
+    "rolling_iki_mean_20_ms",
+    "position_in_word",
+    "prev_char_is_space",
+    "is_space",
+    "is_uppercase",
+    "recent_backspace_count_5",
+    "recent_backspace_count_20",
+    "time_since_session_start_s",
+    "iki_ratio_to_baseline"
+  ],
+  "classes": [
+    "correct",
+    "insertion",
+    "substitution",
+    "transposition",
+    "capitalization",
+    "spacing",
+    "punctuation"
+  ],
+  "causal": true,
+  "label_source": "hcsd.errors.character_labels (reference alignment + correction trace)",
+  "prediction_point": "character keydown"
+}

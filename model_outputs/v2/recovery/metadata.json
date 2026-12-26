@@ -1,0 +1,26 @@
+{
+  "model_name": "recovery",
+  "model_version": "2.0.0",
+  "schema_version": 2,
+  "trained_at": "2026-12-26T19:25:22.151943+00:00",
+  "python_version": "3.14.6",
+  "scikit_learn_version": "1.9.1",
+  "dataset": {
+    "synthetic": true,
+    "source": "data/synthetic/trial_dataset (supplied HCSD synthetic trial dataset, 6 post windows)",
+    "human_empirical_evidence": false
+  },
+  "feature_schema": "C:\\PROJECTS\\HCSD_Research\\model_outputs\\v2\\recovery\\feature_schema.json",
+  "metrics_file": "C:\\PROJECTS\\HCSD_Research\\model_outputs\\v2\\recovery\\metrics.json",
+  "artifact_status": "valid",
+  "target_definition": "operational recovery window from provisional baseline-relative tolerance criteria; right-censored at window 6",
+  "validation": {
+    "cv": "participant-grouped GroupKFold (C-index)",
+    "test": "participant-disjoint held-out test file",
+    "loso": "participant-leave-one-out on training participants"
+  },
+  "evaluation_status": "synthetic_pipeline_validation_only",
+  "real_data_evaluation": "pending",
+  "model_type": "Weibull AFT survival model (L2 regularised)",
+  "random_state": 42
+}

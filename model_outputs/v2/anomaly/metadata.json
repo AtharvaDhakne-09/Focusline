@@ -1,0 +1,20 @@
+{
+  "model_name": "anomaly",
+  "model_version": "2.0.0",
+  "schema_version": 2,
+  "trained_at": "2026-12-26T19:25:23.835691+00:00",
+  "python_version": "3.14.6",
+  "scikit_learn_version": "1.9.1",
+  "dataset": {
+    "synthetic": true,
+    "source": "data/synthetic/keystroke_sim (simulated keystroke streams)",
+    "human_empirical_evidence": false
+  },
+  "feature_schema": "C:\\PROJECTS\\HCSD_Research\\model_outputs\\v2\\anomaly\\feature_schema.json",
+  "metrics_file": "C:\\PROJECTS\\HCSD_Research\\model_outputs\\v2\\anomaly\\metrics.json",
+  "artifact_status": "valid",
+  "validation": "participant-grouped GroupKFold out-of-fold evaluation; final artifacts fitted on all reference sessions",
+  "evaluation_status": "synthetic_pipeline_validation_only",
+  "real_data_evaluation": "pending",
+  "random_state": 42
+}

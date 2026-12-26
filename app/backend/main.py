@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import sqlite3
 import uuid
+from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -13,10 +14,27 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+try:  # package import (uvicorn app.backend.main:app)
+    from .database import get_connection, get_db_path, init_db
+    from .v2_api import get_bundles
+    from .v2_api import router as v2_router
+except ImportError:  # direct execution / minimal module loading
+    from database import get_connection, get_db_path, init_db  # type: ignore[no-redef]
+    from v2_api import get_bundles  # type: ignore[no-redef]
+    from v2_api import router as v2_router  # type: ignore[no-redef]
+
 BASE_DIR = Path(__file__).resolve().parents[2]
 APP_ARTIFACT = BASE_DIR / "model_outputs" / "application_models.joblib"
 RECOVERY_ARTIFACT = BASE_DIR / "model_outputs" / "production_models.joblib"
-DB_PATH = BASE_DIR / "app" / "prediction_history.sqlite3"
+
+
+@asynccontextmanager
+async def lifespan(application: FastAPI):
+    init_db()
+    # Fail loudly on missing, corrupt or version-mismatched v2 artifacts.
+    get_bundles()
+    yield
+
 
 if not APP_ARTIFACT.exists() or not RECOVERY_ARTIFACT.exists():
     raise RuntimeError("Train application and production models before starting the API.")
@@ -25,13 +43,18 @@ APP_BUNDLE = joblib.load(APP_ARTIFACT)
 RECOVERY_BUNDLE = joblib.load(RECOVERY_ARTIFACT)
 FEATURES = APP_BUNDLE["features"]
 
-app = FastAPI(title="Personalized Cognitive Interruption API", version="2.0.0")
+app = FastAPI(
+    title="Personalized Cognitive Interruption API",
+    version="2.0.0",
+    lifespan=lifespan,
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.include_router(v2_router)
 
 
 class Context(BaseModel):
@@ -82,31 +105,8 @@ class OutcomeCreate(BaseModel):
 
 
 def db() -> sqlite3.Connection:
-    DB_PATH.parent.mkdir(exist_ok=True)
-    connection = sqlite3.connect(DB_PATH)
-    connection.row_factory = sqlite3.Row
-    connection.executescript(
-        """
-        CREATE TABLE IF NOT EXISTS users (
-            user_id TEXT PRIMARY KEY, display_name TEXT NOT NULL,
-            created_at TEXT NOT NULL, consent_notification_access INTEGER NOT NULL DEFAULT 0
-        );
-        CREATE TABLE IF NOT EXISTS baselines (
-            id INTEGER PRIMARY KEY AUTOINCREMENT, user_id TEXT NOT NULL,
-            created_at TEXT NOT NULL, wpm REAL NOT NULL, error_rate REAL NOT NULL,
-            accuracy REAL NOT NULL, task_type TEXT NOT NULL
-        );
-        CREATE TABLE IF NOT EXISTS events (
-            event_id TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL,
-            source TEXT NOT NULL, category TEXT NOT NULL, context TEXT NOT NULL,
-            predicted_duration REAL NOT NULL, prediction_kind TEXT NOT NULL,
-            sample_count INTEGER NOT NULL, actual_duration REAL, returned_to_task INTEGER,
-            post_wpm REAL, post_error_rate REAL
-        );
-        """
-    )
-    connection.commit()
-    return connection
+    init_db()
+    return get_connection()
 
 
 def user_or_404(connection: sqlite3.Connection, user_id: str) -> sqlite3.Row:

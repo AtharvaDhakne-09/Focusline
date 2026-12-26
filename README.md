@@ -72,3 +72,51 @@ event category/source, model prediction, and optional measured outcomes. It
 does not store notification message contents. The History page provides a
 delete-my-data action. Notification permission is requested only when the user
 triggers the simulator and can be disabled in the dashboard.
+
+## v2 research system (keystroke study)
+
+On top of the legacy companion, the repository now contains a research-grade
+typing and interruption subsystem:
+
+- **Collect:** the **Research lab** tab creates a consenting participant, runs
+  baseline/normal/post copy-typing sessions, records timestamped keydown/keyup
+  events, and stores sessions locally in SQLite via `/api/v2`.
+- **Analyse:** alignment-based error taxonomy, correction-trace latency,
+  personal baseline deviations, causal per-character error classification, and
+  anomaly scoring are computed on each completed session.
+- **Models A-E:** error detection, degradation regression, impact
+  classification, Weibull AFT recovery survival, and anomaly detection live in
+  `hcsd/models/` with versioned artifacts under `model_outputs/v2/`.
+
+Train and evaluate (synthetic pipeline validation only):
+
+```powershell
+& ".venv\Scripts\python.exe" scripts\generate_synthetic_keystrokes.py
+& ".venv\Scripts\python.exe" scripts\train_models.py
+& ".venv\Scripts\python.exe" scripts\evaluate_models.py
+```
+
+Run the automated tests:
+
+```powershell
+& ".venv\Scripts\python.exe" -m pytest -q
+```
+
+**Important status:** all v2 models are trained and evaluated on **synthetic
+data only** (`evaluation_status: synthetic_pipeline_validation_only`,
+`real_data_evaluation: pending`). Real participant data has not been collected.
+Do not present synthetic metrics as human empirical findings; model outputs
+are not medical advice. See `docs/` for the full methodology, architecture,
+evaluation, results, limitations, and reproducibility details:
+
+- `docs/RESEARCH_METHODOLOGY.md`
+- `docs/DATA_COLLECTION_PROTOCOL.md`, `docs/DATA_PRIVACY.md`
+- `docs/FEATURE_DICTIONARY.md`
+- `docs/ML_ARCHITECTURE.md`, `docs/MODEL_EVALUATION.md`
+- `docs/EXPERIMENT_RESULTS.md`, `docs/LIMITATIONS.md`
+- `docs/REPRODUCIBILITY.md`, `docs/FINAL_IMPLEMENTATION_REPORT.md`
+
+The legacy API endpoints and UI tabs remain compatible. The v2 API is mounted
+under `/api/v2` (health, models, participants, sessions, events, analysis,
+baseline, analytics, predictions); database migrations run automatically at
+startup and can be redirected with `HCSD_DB_PATH`.

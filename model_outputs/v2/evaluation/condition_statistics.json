@@ -1,0 +1,970 @@
+{
+  "window1_speed_change_percent_vs_baseline": {
+    "value_key": "window1_speed_change_percent_vs_baseline",
+    "by_condition": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean": -8.575555555555557,
+        "median": -8.16,
+        "sd": 6.872690529088894,
+        "ci_mean": {
+          "estimate": -8.575555555555557,
+          "ci_low": -9.5890625,
+          "ci_high": -7.548434722222221,
+          "n": 180
+        }
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean": -12.322777777777777,
+        "median": -13.445,
+        "sd": 6.024034641182157,
+        "ci_mean": {
+          "estimate": -12.322777777777777,
+          "ci_low": -13.178004166666666,
+          "ci_high": -11.4654875,
+          "n": 180
+        }
+      },
+      "Email notification": {
+        "n": 180,
+        "mean": -6.13511111111111,
+        "median": -6.3100000000000005,
+        "sd": 6.526507830138496,
+        "ci_mean": {
+          "estimate": -6.13511111111111,
+          "ci_low": -7.096169444444444,
+          "ci_high": -5.208029166666668,
+          "n": 180
+        }
+      },
+      "Message notification": {
+        "n": 180,
+        "mean": -5.551222222222222,
+        "median": -5.234999999999999,
+        "sd": 7.230691619141527,
+        "ci_mean": {
+          "estimate": -5.551222222222222,
+          "ci_low": -6.59340138888889,
+          "ci_high": -4.4939180555555565,
+          "n": 180
+        }
+      },
+      "No interruption": {
+        "n": 180,
+        "mean": 0.3774444444444444,
+        "median": 0.14500000000000002,
+        "sd": 4.337829455196596,
+        "ci_mean": {
+          "estimate": 0.3774444444444444,
+          "ci_low": -0.22961944444444443,
+          "ci_high": 1.0314444444444444,
+          "n": 180
+        }
+      },
+      "Phone call": {
+        "n": 180,
+        "mean": -10.114,
+        "median": -10.31,
+        "sd": 6.939088665551109,
+        "ci_mean": {
+          "estimate": -10.114,
+          "ci_low": -11.171237499999998,
+          "ci_high": -9.068358333333332,
+          "n": 180
+        }
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean": -7.141000000000001,
+        "median": -6.99,
+        "sd": 7.275851010910056,
+        "ci_mean": {
+          "estimate": -7.141000000000001,
+          "ci_low": -8.209116666666668,
+          "ci_high": -6.134383333333336,
+          "n": 180
+        }
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean": -12.847111111111113,
+        "median": -13.21,
+        "sd": 5.964564399786917,
+        "ci_mean": {
+          "estimate": -12.847111111111113,
+          "ci_low": -13.6473125,
+          "ci_high": -11.984245833333333,
+          "n": 180
+        }
+      }
+    },
+    "kruskal": {
+      "n_groups": 8,
+      "p_value": 4.774710176880966e-85,
+      "statistic": 412.58155207498095
+    },
+    "control": "No interruption",
+    "comparisons_vs_control": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean_before": 0.3774444444444444,
+        "mean_after": -8.575555555555557,
+        "mean_difference": -8.953,
+        "difference_ci": {
+          "estimate": -8.953,
+          "ci_low": -10.180445833333332,
+          "ci_high": -7.782434722222224,
+          "n": 180
+        },
+        "p_value": 3.5867187561061465e-24,
+        "statistic": 1045.0,
+        "effect_size": -0.8717004297114794,
+        "cohens_d": -1.077535524930898,
+        "control_mean": 0.3774444444444444,
+        "condition_mean": -8.575555555555557,
+        "p_value_holm": 1.4346875024424586e-23
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean_before": 0.3774444444444444,
+        "mean_after": -12.322777777777777,
+        "mean_difference": -12.700222222222221,
+        "difference_ci": {
+          "estimate": -12.700222222222221,
+          "ci_low": -13.731429166666667,
+          "ci_high": -11.723373611111114,
+          "n": 180
+        },
+        "p_value": 1.9442299598391494e-30,
+        "statistic": 118.0,
+        "effect_size": -0.985512584407612,
+        "cohens_d": -1.8097603782936627,
+        "control_mean": 0.3774444444444444,
+        "condition_mean": -12.322777777777777,
+        "p_value_holm": 1.1665379759034896e-29
+      },
+      "Email notification": {
+        "n": 180,
+        "mean_before": 0.3774444444444444,
+        "mean_after": -6.13511111111111,
+        "mean_difference": -6.512555555555555,
+        "difference_ci": {
+          "estimate": -6.512555555555555,
+          "ci_low": -7.6486625,
+          "ci_high": -5.436709722222223,
+          "n": 180
+        },
+        "p_value": 2.3485262517515542e-20,
+        "statistic": 1673.0,
+        "effect_size": -0.7945979128299571,
+        "cohens_d": -0.8931107007396292,
+        "control_mean": 0.3774444444444444,
+        "condition_mean": -6.13511111111111,
+        "p_value_holm": 4.6970525035031085e-20
+      },
+      "Message notification": {
+        "n": 180,
+        "mean_before": 0.3774444444444444,
+        "mean_after": -5.551222222222222,
+        "mean_difference": -5.928666666666666,
+        "difference_ci": {
+          "estimate": -5.928666666666666,
+          "ci_low": -7.168951388888889,
+          "ci_high": -4.705281944444445,
+          "n": 180
+        },
+        "p_value": 2.4897911200356017e-14,
+        "statistic": 2809.0,
+        "effect_size": -0.6551258440761203,
+        "cohens_d": -0.6815334231104928,
+        "control_mean": 0.3774444444444444,
+        "condition_mean": -5.551222222222222,
+        "p_value_holm": 2.4897911200356017e-14
+      },
+      "Phone call": {
+        "n": 180,
+        "mean_before": 0.3774444444444444,
+        "mean_after": -10.114,
+        "mean_difference": -10.491444444444445,
+        "difference_ci": {
+          "estimate": -10.491444444444445,
+          "ci_low": -11.791337500000001,
+          "ci_high": -9.196940277777777,
+          "n": 180
+        },
+        "p_value": 1.2493712761197564e-25,
+        "statistic": 819.0,
+        "effect_size": -0.8994475138121547,
+        "cohens_d": -1.2324511097718354,
+        "control_mean": 0.3774444444444444,
+        "condition_mean": -10.114,
+        "p_value_holm": 6.246856380598782e-25
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean_before": 0.3774444444444444,
+        "mean_after": -7.141000000000001,
+        "mean_difference": -7.5184444444444445,
+        "difference_ci": {
+          "estimate": -7.5184444444444445,
+          "ci_low": -8.749201388888887,
+          "ci_high": -6.305743055555556,
+          "n": 180
+        },
+        "p_value": 8.929625417248603e-21,
+        "statistic": 1601.0,
+        "effect_size": -0.8034376918354819,
+        "cohens_d": -0.8883020935624251,
+        "control_mean": 0.3774444444444444,
+        "condition_mean": -7.141000000000001,
+        "p_value_holm": 2.678887625174581e-20
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean_before": 0.3774444444444444,
+        "mean_after": -12.847111111111113,
+        "mean_difference": -13.224555555555556,
+        "difference_ci": {
+          "estimate": -13.224555555555556,
+          "ci_low": -14.216020833333332,
+          "ci_high": -12.237997222222223,
+          "n": 180
+        },
+        "p_value": 1.0719155359874899e-30,
+        "statistic": 82.0,
+        "effect_size": -0.9899324739103744,
+        "cohens_d": -1.8758110893170004,
+        "control_mean": 0.3774444444444444,
+        "condition_mean": -12.847111111111113,
+        "p_value_holm": 7.503408751912429e-30
+      }
+    }
+  },
+  "window1_error_rate_change_vs_baseline": {
+    "value_key": "window1_error_rate_change_vs_baseline",
+    "by_condition": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean": 0.011268333333333332,
+        "median": 0.012,
+        "sd": 0.017166501337093257,
+        "ci_mean": {
+          "estimate": 0.011268333333333332,
+          "ci_low": 0.008666013888888888,
+          "ci_high": 0.013914597222222217,
+          "n": 180
+        }
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean": 0.01765055555555555,
+        "median": 0.01925,
+        "sd": 0.014389546551888401,
+        "ci_mean": {
+          "estimate": 0.01765055555555555,
+          "ci_low": 0.01556025,
+          "ci_high": 0.019719763888888887,
+          "n": 180
+        }
+      },
+      "Email notification": {
+        "n": 180,
+        "mean": 0.00868611111111111,
+        "median": 0.0083,
+        "sd": 0.014944664277883489,
+        "ci_mean": {
+          "estimate": 0.00868611111111111,
+          "ci_low": 0.006495944444444446,
+          "ci_high": 0.010871166666666666,
+          "n": 180
+        }
+      },
+      "Message notification": {
+        "n": 180,
+        "mean": 0.005558333333333333,
+        "median": 0.0048000000000000004,
+        "sd": 0.01667071119454247,
+        "ci_mean": {
+          "estimate": 0.005558333333333333,
+          "ci_low": 0.0031143333333333335,
+          "ci_high": 0.008007263888888888,
+          "n": 180
+        }
+      },
+      "No interruption": {
+        "n": 180,
+        "mean": -0.0009261111111111111,
+        "median": -0.00175,
+        "sd": 0.012101241285834128,
+        "ci_mean": {
+          "estimate": -0.0009261111111111111,
+          "ci_low": -0.0027356944444444442,
+          "ci_high": 0.000825680555555555,
+          "n": 180
+        }
+      },
+      "Phone call": {
+        "n": 180,
+        "mean": 0.012933333333333335,
+        "median": 0.012549999999999999,
+        "sd": 0.015901916542375338,
+        "ci_mean": {
+          "estimate": 0.012933333333333335,
+          "ci_low": 0.010528305555555556,
+          "ci_high": 0.015387625,
+          "n": 180
+        }
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean": 0.011485555555555554,
+        "median": 0.01185,
+        "sd": 0.015258942326343726,
+        "ci_mean": {
+          "estimate": 0.011485555555555554,
+          "ci_low": 0.009224152777777779,
+          "ci_high": 0.013617250000000001,
+          "n": 180
+        }
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean": 0.017517777777777778,
+        "median": 0.017750000000000002,
+        "sd": 0.013299028214825372,
+        "ci_mean": {
+          "estimate": 0.017517777777777778,
+          "ci_low": 0.015469555555555556,
+          "ci_high": 0.01938170833333333,
+          "n": 180
+        }
+      }
+    },
+    "kruskal": {
+      "n_groups": 8,
+      "p_value": 1.1780558769185917e-39,
+      "statistic": 199.94660883822863
+    },
+    "control": "No interruption",
+    "comparisons_vs_control": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean_before": -0.0009261111111111111,
+        "mean_after": 0.011268333333333332,
+        "mean_difference": 0.012194444444444445,
+        "difference_ci": {
+          "estimate": 0.012194444444444445,
+          "ci_low": 0.009138236111111113,
+          "ci_high": 0.015143986111111112,
+          "n": 180
+        },
+        "p_value": 1.6101498269671638e-12,
+        "statistic": 3150.5,
+        "effect_size": 0.6088764742396028,
+        "cohens_d": 0.6057013333552892,
+        "control_mean": -0.0009261111111111111,
+        "condition_mean": 0.011268333333333332,
+        "p_value_holm": 4.830449480901491e-12
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean_before": -0.0009261111111111111,
+        "mean_after": 0.01765055555555555,
+        "mean_difference": 0.018576666666666665,
+        "difference_ci": {
+          "estimate": 0.018576666666666665,
+          "ci_low": 0.01579830555555555,
+          "ci_high": 0.02133125,
+          "n": 180
+        },
+        "p_value": 2.3224357378074544e-22,
+        "statistic": 1336.0,
+        "effect_size": 0.8359729895641498,
+        "cohens_d": 1.0036503921622513,
+        "control_mean": -0.0009261111111111111,
+        "condition_mean": 0.01765055555555555,
+        "p_value_holm": 1.3934614426844726e-21
+      },
+      "Email notification": {
+        "n": 180,
+        "mean_before": -0.0009261111111111111,
+        "mean_after": 0.00868611111111111,
+        "mean_difference": 0.009612222222222222,
+        "difference_ci": {
+          "estimate": 0.009612222222222222,
+          "ci_low": 0.007009305555555556,
+          "ci_high": 0.012206736111111113,
+          "n": 180
+        },
+        "p_value": 2.4232693149392433e-10,
+        "statistic": 3712.5,
+        "effect_size": 0.5441988950276243,
+        "cohens_d": 0.523830015362593,
+        "control_mean": -0.0009261111111111111,
+        "condition_mean": 0.00868611111111111,
+        "p_value_holm": 4.846538629878487e-10
+      },
+      "Message notification": {
+        "n": 180,
+        "mean_before": -0.0009261111111111111,
+        "mean_after": 0.005558333333333333,
+        "mean_difference": 0.006484444444444445,
+        "difference_ci": {
+          "estimate": 0.006484444444444445,
+          "ci_low": 0.0033832638888888888,
+          "ci_high": 0.009565041666666666,
+          "n": 180
+        },
+        "p_value": 0.0002517549084821462,
+        "statistic": 5445.5,
+        "effect_size": 0.3163643211348942,
+        "cohens_d": 0.3105485339798301,
+        "control_mean": -0.0009261111111111111,
+        "condition_mean": 0.005558333333333333,
+        "p_value_holm": 0.0002517549084821462
+      },
+      "Phone call": {
+        "n": 180,
+        "mean_before": -0.0009261111111111111,
+        "mean_after": 0.012933333333333335,
+        "mean_difference": 0.013859444444444443,
+        "difference_ci": {
+          "estimate": 0.013859444444444443,
+          "ci_low": 0.01105102777777778,
+          "ci_high": 0.016654763888888886,
+          "n": 180
+        },
+        "p_value": 1.8724191392929143e-16,
+        "statistic": 2341.5,
+        "effect_size": 0.7093109869646183,
+        "cohens_d": 0.7325665719062829,
+        "control_mean": -0.0009261111111111111,
+        "condition_mean": 0.012933333333333335,
+        "p_value_holm": 9.362095696464572e-16
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean_before": -0.0009261111111111111,
+        "mean_after": 0.011485555555555554,
+        "mean_difference": 0.012411666666666665,
+        "difference_ci": {
+          "estimate": 0.012411666666666665,
+          "ci_low": 0.009679374999999999,
+          "ci_high": 0.015153624999999999,
+          "n": 180
+        },
+        "p_value": 8.539447803863736e-14,
+        "statistic": 2921.5,
+        "effect_size": 0.6413136893799877,
+        "cohens_d": 0.6586764009155959,
+        "control_mean": -0.0009261111111111111,
+        "condition_mean": 0.011485555555555554,
+        "p_value_holm": 3.4157791215454946e-13
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean_before": -0.0009261111111111111,
+        "mean_after": 0.017517777777777778,
+        "mean_difference": 0.018443888888888888,
+        "difference_ci": {
+          "estimate": 0.018443888888888888,
+          "ci_low": 0.015706527777777778,
+          "ci_high": 0.021242972222222222,
+          "n": 180
+        },
+        "p_value": 1.1482511755595254e-22,
+        "statistic": 1286.0,
+        "effect_size": 0.8421117249846531,
+        "cohens_d": 1.0026673714523753,
+        "control_mean": -0.0009261111111111111,
+        "condition_mean": 0.017517777777777778,
+        "p_value_holm": 8.037758228916678e-22
+      }
+    }
+  },
+  "window1_post_typing_wpm": {
+    "value_key": "window1_post_typing_wpm",
+    "by_condition": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean": 44.85616666666667,
+        "median": 43.36,
+        "sd": 15.079505914693787,
+        "ci_mean": {
+          "estimate": 44.85616666666667,
+          "ci_low": 42.70990138888889,
+          "ci_high": 47.1604625,
+          "n": 180
+        }
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean": 43.06627777777778,
+        "median": 42.7,
+        "sd": 14.37182295348114,
+        "ci_mean": {
+          "estimate": 43.06627777777778,
+          "ci_low": 40.95830138888889,
+          "ci_high": 45.240420833333324,
+          "n": 180
+        }
+      },
+      "Email notification": {
+        "n": 180,
+        "mean": 45.92533333333334,
+        "median": 45.129999999999995,
+        "sd": 15.294494843373105,
+        "ci_mean": {
+          "estimate": 45.92533333333334,
+          "ci_low": 43.632531944444445,
+          "ci_high": 48.287415277777775,
+          "n": 180
+        }
+      },
+      "Message notification": {
+        "n": 180,
+        "mean": 46.73855555555556,
+        "median": 45.709999999999994,
+        "sd": 16.320243902295577,
+        "ci_mean": {
+          "estimate": 46.73855555555556,
+          "ci_low": 44.352475,
+          "ci_high": 49.171429166666655,
+          "n": 180
+        }
+      },
+      "No interruption": {
+        "n": 180,
+        "mean": 49.405055555555556,
+        "median": 49.980000000000004,
+        "sd": 16.307422291233088,
+        "ci_mean": {
+          "estimate": 49.405055555555556,
+          "ci_low": 47.06846527777777,
+          "ci_high": 51.85382638888889,
+          "n": 180
+        }
+      },
+      "Phone call": {
+        "n": 180,
+        "mean": 43.95522222222222,
+        "median": 43.93,
+        "sd": 14.288106061010206,
+        "ci_mean": {
+          "estimate": 43.95522222222222,
+          "ci_low": 41.811465277777785,
+          "ci_high": 46.09741944444444,
+          "n": 180
+        }
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean": 45.6445,
+        "median": 45.25,
+        "sd": 15.412038473745163,
+        "ci_mean": {
+          "estimate": 45.6445,
+          "ci_low": 43.422515277777784,
+          "ci_high": 47.99408888888889,
+          "n": 180
+        }
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean": 42.62005555555555,
+        "median": 42.375,
+        "sd": 14.681049141921394,
+        "ci_mean": {
+          "estimate": 42.62005555555555,
+          "ci_low": 40.420525,
+          "ci_high": 44.867693055555556,
+          "n": 180
+        }
+      }
+    },
+    "kruskal": {
+      "n_groups": 8,
+      "p_value": 0.00322591603375918,
+      "statistic": 21.396219944545788
+    },
+    "control": "No interruption",
+    "comparisons_vs_control": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean_before": 49.405055555555556,
+        "mean_after": 44.85616666666667,
+        "mean_difference": -4.548888888888889,
+        "difference_ci": {
+          "estimate": -4.548888888888889,
+          "ci_low": -5.4445805555555555,
+          "ci_high": -3.662808333333335,
+          "n": 180
+        },
+        "p_value": 2.3752742681646033e-17,
+        "statistic": 2213.0,
+        "effect_size": -0.7282995702885205,
+        "cohens_d": -0.7837154149678204,
+        "control_mean": 49.405055555555556,
+        "condition_mean": 44.85616666666667,
+        "p_value_holm": 9.501097072658413e-17
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean_before": 49.405055555555556,
+        "mean_after": 43.06627777777778,
+        "mean_difference": -6.338777777777778,
+        "difference_ci": {
+          "estimate": -6.338777777777778,
+          "ci_low": -7.1064902777777785,
+          "ci_high": -5.657161111111111,
+          "n": 180
+        },
+        "p_value": 4.208984525367677e-27,
+        "statistic": 597.5,
+        "effect_size": -0.9266421117249847,
+        "cohens_d": -1.2487959269825042,
+        "control_mean": 49.405055555555556,
+        "condition_mean": 43.06627777777778,
+        "p_value_holm": 2.946289167757374e-26
+      },
+      "Email notification": {
+        "n": 180,
+        "mean_before": 49.405055555555556,
+        "mean_after": 45.92533333333334,
+        "mean_difference": -3.4797222222222217,
+        "difference_ci": {
+          "estimate": -3.4797222222222217,
+          "ci_low": -4.1826333333333325,
+          "ci_high": -2.7876652777777777,
+          "n": 180
+        },
+        "p_value": 1.2743843164730146e-16,
+        "statistic": 2351.5,
+        "effect_size": -0.7112952731737262,
+        "cohens_d": -0.7305241799619779,
+        "control_mean": 49.405055555555556,
+        "condition_mean": 45.92533333333334,
+        "p_value_holm": 3.8231529494190437e-16
+      },
+      "Message notification": {
+        "n": 180,
+        "mean_before": 49.405055555555556,
+        "mean_after": 46.73855555555556,
+        "mean_difference": -2.6664999999999996,
+        "difference_ci": {
+          "estimate": -2.6664999999999996,
+          "ci_low": -3.484202777777777,
+          "ci_high": -1.8012986111111116,
+          "n": 180
+        },
+        "p_value": 5.29831083723651e-09,
+        "statistic": 4058.5,
+        "effect_size": -0.501718845917741,
+        "cohens_d": -0.4681705847909342,
+        "control_mean": 49.405055555555556,
+        "condition_mean": 46.73855555555556,
+        "p_value_holm": 5.29831083723651e-09
+      },
+      "Phone call": {
+        "n": 180,
+        "mean_before": 49.405055555555556,
+        "mean_after": 43.95522222222222,
+        "mean_difference": -5.449833333333332,
+        "difference_ci": {
+          "estimate": -5.449833333333332,
+          "ci_low": -6.402830555555554,
+          "ci_high": -4.504173611111112,
+          "n": 180
+        },
+        "p_value": 9.95238985227372e-20,
+        "statistic": 1782.0,
+        "effect_size": -0.7812154696132597,
+        "cohens_d": -0.8582098900416703,
+        "control_mean": 49.405055555555556,
+        "condition_mean": 43.95522222222222,
+        "p_value_holm": 4.97619492613686e-19
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean_before": 49.405055555555556,
+        "mean_after": 45.6445,
+        "mean_difference": -3.760555555555556,
+        "difference_ci": {
+          "estimate": -3.760555555555556,
+          "ci_low": -4.516805555555555,
+          "ci_high": -2.9654277777777787,
+          "n": 180
+        },
+        "p_value": 4.9925329330368555e-16,
+        "statistic": 2466.5,
+        "effect_size": -0.6971761817065685,
+        "cohens_d": -0.7155249255966692,
+        "control_mean": 49.405055555555556,
+        "condition_mean": 45.6445,
+        "p_value_holm": 9.985065866073711e-16
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean_before": 49.405055555555556,
+        "mean_after": 42.62005555555555,
+        "mean_difference": -6.785,
+        "difference_ci": {
+          "estimate": -6.785,
+          "ci_low": -7.51995138888889,
+          "ci_high": -6.014836111111112,
+          "n": 180
+        },
+        "p_value": 5.353164567762768e-27,
+        "statistic": 613.0,
+        "effect_size": -0.9247391037446286,
+        "cohens_d": -1.2695940183995824,
+        "control_mean": 49.405055555555556,
+        "condition_mean": 42.62005555555555,
+        "p_value_holm": 3.211898740657661e-26
+      }
+    }
+  },
+  "window1_post_error_rate": {
+    "value_key": "window1_post_error_rate",
+    "by_condition": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean": 0.08394277777777778,
+        "median": 0.077,
+        "sd": 0.048231366310228646,
+        "ci_mean": {
+          "estimate": 0.08394277777777778,
+          "ci_low": 0.07673695833333333,
+          "ci_high": 0.09123611111111113,
+          "n": 180
+        }
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean": 0.09110722222222224,
+        "median": 0.08225,
+        "sd": 0.04740979677481935,
+        "ci_mean": {
+          "estimate": 0.09110722222222224,
+          "ci_low": 0.0839455,
+          "ci_high": 0.09822288888888889,
+          "n": 180
+        }
+      },
+      "Email notification": {
+        "n": 180,
+        "mean": 0.08173277777777778,
+        "median": 0.07425000000000001,
+        "sd": 0.04917989873076416,
+        "ci_mean": {
+          "estimate": 0.08173277777777778,
+          "ci_low": 0.07448594444444445,
+          "ci_high": 0.08932931944444444,
+          "n": 180
+        }
+      },
+      "Message notification": {
+        "n": 180,
+        "mean": 0.07873722222222222,
+        "median": 0.074,
+        "sd": 0.049379329842602473,
+        "ci_mean": {
+          "estimate": 0.07873722222222222,
+          "ci_low": 0.07130395833333332,
+          "ci_high": 0.08609827777777777,
+          "n": 180
+        }
+      },
+      "No interruption": {
+        "n": 180,
+        "mean": 0.07114166666666666,
+        "median": 0.06215,
+        "sd": 0.04950035141797272,
+        "ci_mean": {
+          "estimate": 0.07114166666666666,
+          "ci_low": 0.06381433333333333,
+          "ci_high": 0.07866277777777778,
+          "n": 180
+        }
+      },
+      "Phone call": {
+        "n": 180,
+        "mean": 0.08413944444444445,
+        "median": 0.08299999999999999,
+        "sd": 0.048263320443669155,
+        "ci_mean": {
+          "estimate": 0.08413944444444445,
+          "ci_low": 0.07682019444444445,
+          "ci_high": 0.09144551388888889,
+          "n": 180
+        }
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean": 0.08300555555555555,
+        "median": 0.07585,
+        "sd": 0.050085746277125205,
+        "ci_mean": {
+          "estimate": 0.08300555555555555,
+          "ci_low": 0.07559159722222222,
+          "ci_high": 0.09090804166666666,
+          "n": 180
+        }
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean": 0.08908277777777777,
+        "median": 0.0829,
+        "sd": 0.04592160532708175,
+        "ci_mean": {
+          "estimate": 0.08908277777777777,
+          "ci_low": 0.08212456944444446,
+          "ci_high": 0.09599887499999997,
+          "n": 180
+        }
+      }
+    },
+    "kruskal": {
+      "n_groups": 8,
+      "p_value": 0.002292275385184409,
+      "statistic": 22.258580681579954
+    },
+    "control": "No interruption",
+    "comparisons_vs_control": {
+      "Another person asking a question": {
+        "n": 180,
+        "mean_before": 0.07114166666666666,
+        "mean_after": 0.08394277777777778,
+        "mean_difference": 0.01280111111111111,
+        "difference_ci": {
+          "estimate": 0.01280111111111111,
+          "ci_low": 0.008621819444444442,
+          "ci_high": 0.016693930555555556,
+          "n": 180
+        },
+        "p_value": 6.7016229007727744e-09,
+        "statistic": 4086.0,
+        "effect_size": 0.4983425414364641,
+        "cohens_d": 0.4796688000107198,
+        "control_mean": 0.07114166666666666,
+        "condition_mean": 0.08394277777777778,
+        "p_value_holm": 2.0104868702318322e-08
+      },
+      "Cognitively demanding question": {
+        "n": 180,
+        "mean_before": 0.07114166666666666,
+        "mean_after": 0.09110722222222224,
+        "mean_difference": 0.019965555555555556,
+        "difference_ci": {
+          "estimate": 0.019965555555555556,
+          "ci_low": 0.016491583333333334,
+          "ci_high": 0.023651263888888892,
+          "n": 180
+        },
+        "p_value": 1.0314844143858343e-18,
+        "statistic": 1962.5,
+        "effect_size": 0.7590546347452425,
+        "cohens_d": 0.8253979629147828,
+        "control_mean": 0.07114166666666666,
+        "condition_mean": 0.09110722222222224,
+        "p_value_holm": 7.220390900700841e-18
+      },
+      "Email notification": {
+        "n": 180,
+        "mean_before": 0.07114166666666666,
+        "mean_after": 0.08173277777777778,
+        "mean_difference": 0.01059111111111111,
+        "difference_ci": {
+          "estimate": 0.01059111111111111,
+          "ci_low": 0.006849305555555555,
+          "ci_high": 0.014174638888888888,
+          "n": 180
+        },
+        "p_value": 2.4738082991445897e-07,
+        "statistic": 4473.0,
+        "effect_size": 0.4446927374301676,
+        "cohens_d": 0.4166097127682137,
+        "control_mean": 0.07114166666666666,
+        "condition_mean": 0.08173277777777778,
+        "p_value_holm": 4.947616598289179e-07
+      },
+      "Message notification": {
+        "n": 180,
+        "mean_before": 0.07114166666666666,
+        "mean_after": 0.07873722222222222,
+        "mean_difference": 0.007595555555555555,
+        "difference_ci": {
+          "estimate": 0.007595555555555555,
+          "ci_low": 0.003986263888888889,
+          "ci_high": 0.011427819444444444,
+          "n": 180
+        },
+        "p_value": 0.0005386988732551703,
+        "statistic": 5583.0,
+        "effect_size": 0.2991023790094784,
+        "cohens_d": 0.2945784554235936,
+        "control_mean": 0.07114166666666666,
+        "condition_mean": 0.07873722222222222,
+        "p_value_holm": 0.0005386988732551703
+      },
+      "Phone call": {
+        "n": 180,
+        "mean_before": 0.07114166666666666,
+        "mean_after": 0.08413944444444445,
+        "mean_difference": 0.012997777777777777,
+        "difference_ci": {
+          "estimate": 0.012997777777777777,
+          "ci_low": 0.009019180555555556,
+          "ci_high": 0.0170559861111111,
+          "n": 180
+        },
+        "p_value": 3.84584296203576e-09,
+        "statistic": 3965.5,
+        "effect_size": 0.5076970825574177,
+        "cohens_d": 0.4907486075027905,
+        "control_mean": 0.07114166666666666,
+        "condition_mean": 0.08413944444444445,
+        "p_value_holm": 1.538337184814304e-08
+      },
+      "Social media notification": {
+        "n": 180,
+        "mean_before": 0.07114166666666666,
+        "mean_after": 0.08300555555555555,
+        "mean_difference": 0.011863888888888889,
+        "difference_ci": {
+          "estimate": 0.011863888888888889,
+          "ci_low": 0.008642472222222223,
+          "ci_high": 0.015175305555555548,
+          "n": 180
+        },
+        "p_value": 5.482117585405841e-10,
+        "statistic": 3801.5,
+        "effect_size": 0.5332719459791283,
+        "cohens_d": 0.5062328586183122,
+        "control_mean": 0.07114166666666666,
+        "condition_mean": 0.08300555555555555,
+        "p_value_holm": 2.741058792702921e-09
+      },
+      "Unrelated computer task": {
+        "n": 180,
+        "mean_before": 0.07114166666666666,
+        "mean_after": 0.08908277777777777,
+        "mean_difference": 0.017941111111111113,
+        "difference_ci": {
+          "estimate": 0.017941111111111113,
+          "ci_low": 0.014438069444444444,
+          "ci_high": 0.021491291666666665,
+          "n": 180
+        },
+        "p_value": 7.827902689593691e-17,
+        "statistic": 2311.0,
+        "effect_size": 0.7162676488643339,
+        "cohens_d": 0.7721668484681805,
+        "control_mean": 0.07114166666666666,
+        "condition_mean": 0.08908277777777777,
+        "p_value_holm": 4.696741613756215e-16
+      }
+    }
+  }
+}
